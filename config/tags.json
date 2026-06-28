@@ -1,0 +1,42 @@
+{
+    "function": [
+      "hook",
+      "problem",
+      "solution",
+      "proof",
+      "trust",
+      "offer",
+      "cta",
+      "filler"
+    ],
+    "camera": [
+      "closeup",
+      "medium",
+      "wide",
+      "selfie"
+    ],
+    "emotion": [
+      "happy",
+      "surprised",
+      "confident",
+      "neutral",
+      "worried"
+    ],
+    "content": [
+      "hairline",
+      "apply_powder",
+      "before_after",
+      "product",
+      "mirror",
+      "scalp",
+      "closeup",
+      "male",
+      "female",
+      "talking",
+      "reaction",
+      "holding_product",
+      "show_result",
+      "spray",
+      "comb"
+    ]
+  }

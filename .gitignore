@@ -1,0 +1,41 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Logs
+logs/
+
+# Environment
+.env
+
+# Upload videos
+upload/
+
+# Temp
+temp/
+
+# Output
+output/
+
+# Database
+data/
+
+# macOS
+.DS_Store
+
+# VSCode
+.vscode/
+
+# Cursor
+.cursor/
+
+assets/raw/
+assets/temp/
+assets/generated/
+assets/preview/
+assets/thumbnail/
+assets/waveform/
+
+data/cache/
+data/backups/
